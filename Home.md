@@ -1,0 +1,1 @@
+tiny compiler with some changes in the code. Used during a computer science class. The original code was made by Kenneth C. Louden and you can find it here: www.cs.uni.edu/~wallingf/teaching/cs4550/support/tiny/
